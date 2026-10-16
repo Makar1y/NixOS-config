@@ -130,6 +130,12 @@
     # Allow unfree packages
     nixpkgs.config.allowUnfree = true;
 
+    # Fonts
+    fonts.packages = with pkgs; [
+      nerd-fonts.jetbrains-mono
+      nerd-fonts.symbols-only
+    ];
+
     # Niri Display Manager: monitor layouts, hotplug popup, mirror routing
     programs.NiriDM = {
       enable = true;
@@ -229,10 +235,6 @@
 
       # NixOS
       nixfmt
-
-      # Fonts
-      (nerd-fonts.symbols-only)
-      (nerd-fonts.jetbrains-mono)
 
       # Custom packages
       self.packages.${pkgs.stdenv.hostPlatform.system}.noctalia-shell
