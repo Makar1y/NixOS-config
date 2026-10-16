@@ -1,6 +1,6 @@
 {
   "Mod+Shift+Slash".show-hotkey-overlay = _: { };
-  "Mod+Ctrl+Tab".spawn = "nautilus";
+  "Mod+Ctrl+Tab".spawn-sh = "alacritty -T Files -e yazi";
 
   "Mod+Space".spawn-sh = "noctalia-shell ipc call launcher toggle";
   "Mod+Tab".focus-column-right = _: { };
