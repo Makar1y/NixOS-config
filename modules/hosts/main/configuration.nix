@@ -120,7 +120,6 @@ imports = [
   programs.NiriDM = {
     enable = true;
     autoHotplug = true;
-    popupProvider = [ "fuzzel" ];
   };
 
   # List packages installed in system profile. To search, run:
@@ -162,7 +161,6 @@ imports = [
 environment.systemPackages = with pkgs; [
        # Browsers & messengers
           firefox
-          discord
           telegram-desktop
 
        # Editors & IDEs
@@ -173,25 +171,21 @@ environment.systemPackages = with pkgs; [
           androidStudioPackages.stable
           github-copilot-cli
 
-       # Office
-          libreoffice-qt
-
           # Terminals & shell tooling
            alacritty
            git
-           gh
+           gh # Needed?
            zoxide
            bat
            lsd
            fastfetch
 
-# System monitors
+    # System monitors
        btop
        bluetuith
 
        # Display mirroring & management
        wl-mirror
-       fuzzel
 
        # Media
           spotify
@@ -212,6 +206,9 @@ environment.systemPackages = with pkgs; [
           haskell-language-server
           dotnet-sdk
 
+      # NixOS
+      nixfmt
+
        # Fonts
           (nerd-fonts.symbols-only)
           (nerd-fonts.jetbrains-mono)
@@ -220,6 +217,20 @@ environment.systemPackages = with pkgs; [
           self.packages.${pkgs.stdenv.hostPlatform.system}.noctalia-shell
           self.packages.${pkgs.stdenv.hostPlatform.system}.worklog
           eduvpn-client
+
+       # Craft apps
+          # Adobe
+          self.packages.${pkgs.stdenv.hostPlatform.system}.photocraft
+          self.packages.${pkgs.stdenv.hostPlatform.system}.filmcraft
+          self.packages.${pkgs.stdenv.hostPlatform.system}.pdfcraft
+
+          # Office
+          self.packages.${pkgs.stdenv.hostPlatform.system}.wordcraft
+          self.packages.${pkgs.stdenv.hostPlatform.system}.gridcraft
+          self.packages.${pkgs.stdenv.hostPlatform.system}.deckcraft
+          
+          # Figma ?
+          self.packages.${pkgs.stdenv.hostPlatform.system}.figcraft
        ];
 
      # Symlink configs into the user home
