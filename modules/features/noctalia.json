@@ -213,7 +213,7 @@
       "screenOverrides": []
     },
     "general": {
-      "avatarImage": "/home/m1y/.face",
+      "avatarImage": "@HOME@/.face",
       "dimmerOpacity": 0.25,
       "showScreenCorners": false,
       "forceBlackScreenCorners": false,
@@ -310,7 +310,7 @@
     "wallpaper": {
       "enabled": true,
       "overviewEnabled": false,
-      "directory": "/home/m1y/Pictures/Wallpapers",
+      "directory": "@HOME@/Pictures/Wallpapers",
       "monitorDirectories": [],
       "enableMultiMonitorDirectories": false,
       "showHiddenFiles": false,
@@ -723,7 +723,7 @@
     "openedPanel": "",
     "lockScreenActive": false,
     "wallpapers": {
-      "eDP-1": "/home/m1y/Pictures/Wallpapers/hypr.png"
+      "eDP-1": "@HOME@/Pictures/Wallpapers/hypr.png"
     },
     "desktopWidgetsEditMode": false,
     "display": {

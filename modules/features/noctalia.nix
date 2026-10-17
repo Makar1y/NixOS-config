@@ -1,4 +1,8 @@
-{ self, inputs, ... }: {
+{ self, inputs, ... }:
+let
+  vars = import ../../vars.nix;
+in
+{
 
   # Overlay the wrapper pkgs so noctalia-qs's breakpad build dep builds under
   # gcc 15/16, which otherwise fails to link with:
@@ -16,7 +20,9 @@
 
   flake.wrappers.noctalia-shell = { pkgs, wlib, ... }: {
     imports = [ wlib.wrapperModules.noctalia-shell ];
-    settings = (builtins.fromJSON (builtins.readFile ./noctalia.json)).settings;
+    settings = (builtins.fromJSON (
+      builtins.replaceStrings [ "@HOME@" ] [ vars.home ] (builtins.readFile ./noctalia.json)
+    )).settings;
   };
 
 }

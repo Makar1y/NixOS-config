@@ -38,11 +38,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1792162886,
-        "narHash": "sha256-bDBN7/XVY2gKZoopQC7z/eKrD2ShA9tq8v6QkLFkC9o=",
+        "lastModified": 1792219537,
+        "narHash": "sha256-uPJ+aFiOGMId8AMVoBzbZQRrWD5rCFC/wEDHXG+1dCc=",
         "owner": "Makar1y",
         "repo": "NiriDM",
-        "rev": "d820f19f3e348b40ef693b6a1068fd652b490606",
+        "rev": "5c3a45dcf0e02cce6056b4d5f03241f46f58feed",
         "type": "github"
       },
       "original": {

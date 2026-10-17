@@ -1,6 +1,6 @@
 { self, inputs, ... }: {
 
-  flake.nixosModules.mainConfiguration = { pkgs, lib, ... }: {
+  flake.nixosModules.mainConfiguration = { pkgs, lib, vars, ... }: {
     imports = [
       self.nixosModules.mainHardware
       self.nixosModules.niri
@@ -12,7 +12,7 @@
     boot.loader.systemd-boot.enable = true;
     boot.loader.efi.canTouchEfiVariables = true;
 
-    networking.hostName = "m1y"; # Define your hostname.
+    networking.hostName = vars.hostName; # Define your hostname.
     # networking.wireless.enable = true;  # Enables wireless support via wpa_supplicant.
 
     # Configure network proxy if necessary
@@ -25,10 +25,10 @@
     virtualisation.docker.enable = true;
 
     # Set your time zone.
-    time.timeZone = "Europe/Vilnius";
+    time.timeZone = vars.timeZone;
 
     # Select internationalisation properties.
-    i18n.defaultLocale = "en_US.UTF-8";
+    i18n.defaultLocale = vars.locale;
 
     # Enable the X11 windowing system.
     services.xserver.enable = true;
@@ -74,7 +74,7 @@
     # services.xserver.libinput.enable = true;
 
     # Define a user account. Don't forget to set a password with ‘passwd’.
-    users.users."m1y" = {
+    users.users.${vars.username} = {
       isNormalUser = true;
       description = "Makariy";
       shell = pkgs.fish;
@@ -84,7 +84,7 @@
         "docker"
       ];
       packages = with pkgs; [
-        # 
+        #
       ];
     };
 
@@ -141,6 +141,7 @@
       enable = true;
       autoHotplug = true;
     };
+    programs.NiriDM.popupTimeout = 60;
 
     # List packages installed in system profile. To search, run:
     # $ nix search wget
@@ -258,12 +259,12 @@
 
     # Symlink configs into the user home
     systemd.tmpfiles.rules = [
-      "L+ /home/m1y/.config/alacritty/alacritty.toml - - - - ${./alacritty.toml}"
-      "L+ /home/m1y/.config/btop/btop.conf - - - - ${./btop.conf}"
-      "d /home/m1y/.config/nvim 0700 m1y users -"
-      "L+ /home/m1y/.config/nvim/init.lua - - - - ${./nvim-init.lua}"
-      "L+ /home/m1y/.config/opencode/tui.json - - - - ${./opencode-tui.json}"
-      "d /home/m1y/.config/worklog 0700 m1y users -"
+      "L+ ${vars.home}/.config/alacritty/alacritty.toml - - - - ${./alacritty.toml}"
+      "L+ ${vars.home}/.config/btop/btop.conf - - - - ${./btop.conf}"
+      "d ${vars.home}/.config/nvim 0700 ${vars.username} users -"
+      "L+ ${vars.home}/.config/nvim/init.lua - - - - ${./nvim-init.lua}"
+      "L+ ${vars.home}/.config/opencode/tui.json - - - - ${./opencode-tui.json}"
+      "d ${vars.home}/.config/worklog 0700 ${vars.username} users -"
     ];
   };
 

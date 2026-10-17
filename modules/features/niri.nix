@@ -36,6 +36,15 @@
           geometry-corner-radius = 12;
           clip-to-geometry = true;
         }
+        # Firefox and VS Code open full width; everything else keeps the default (half width).
+        {
+          matches = [ { app-id = "(?i)^Mozila Firefox$"; } ];
+          default-column-width = { proportion = 1.0; };
+        }
+        {
+          matches = [ { app-id = "(?i)^Visual Studio Code$"; } ];
+          default-column-width = { proportion = 1.0; };
+        }
       ];
       cursor = {
         "xcursor-size" = 12;
