@@ -167,7 +167,7 @@
   "Mod+Shift+T".spawn-sh = "alacritty -T Worklog -e worklog sync"; # Worklog sync
   "Mod+Ctrl+W".spawn-sh = "alacritty -T Network -e nmtui"; # Network (nmtui)
   "Mod+Ctrl+B".spawn-sh = "alacritty -T Bluetooth -e bluetuith"; # Bluetooth (bluetuith)
-  "Mod+Ctrl+K".spawn-sh = "alacritty -T btop -e btop"; # System monitor (btop)
+  "Ctrl+Shift+Escape".spawn-sh = "alacritty --class btop -T btop -e btop --preset 0"; # System monitor (btop)
   "Mod+Shift+P".power-off-monitors = _: { }; # Power off monitors
   "Mod+Shift+W".spawn-sh = "noctalia-shell ipc call wallpaper random"; # Random wallpaper
   "Mod+Shift+N".spawn-sh = "noctalia-shell ipc call nightLight toggle"; # Night light

@@ -57,6 +57,13 @@
           matches = [ { app-id = "(?i)^code$"; } ];
           default-column-width = { proportion = 1.0; };
         }
+        # btop (Ctrl+Shift+Escape) opens as a centered, half-width/half-height floating window.
+        {
+          matches = [ { app-id = "^btop$"; } ];
+          open-floating = true;
+          default-column-width = { proportion = 0.5; };
+          default-window-height = { proportion = 0.5; };
+        }
       ];
       cursor = {
         "xcursor-size" = 12;
