@@ -58,7 +58,7 @@
       spawn-at-startup = [
         "noctalia-shell"
       ];
-      binds = import ./_hotkey-titles.nix;
+      binds = import ./_binds.nix;
     };
     extraSettings = [
       {

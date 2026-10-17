@@ -1,5 +1,5 @@
 {
-  "Mod+Shift+Slash".show-hotkey-overlay = _: { }; # Show hotkeys
+  "Mod+Shift+Slash".spawn-sh = "alacritty -T Hotkeys -e less ~/.config/niri/binds.txt"; # Show keybinds
   "Mod+Ctrl+Tab".spawn-sh = "alacritty -T Files -e yazi"; # Files (yazi)
 
   "Mod+Space".spawn-sh = "noctalia-shell ipc call launcher toggle"; # Application launcher
