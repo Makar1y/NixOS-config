@@ -38,11 +38,11 @@
         }
         # Firefox and VS Code open full width; everything else keeps the default (half width).
         {
-          matches = [ { app-id = "(?i)^Mozila Firefox$"; } ];
+          matches = [ { app-id = "(?i)^firefox$"; } ];
           default-column-width = { proportion = 1.0; };
         }
         {
-          matches = [ { app-id = "(?i)^Visual Studio Code$"; } ];
+          matches = [ { app-id = "(?i)^code$"; } ];
           default-column-width = { proportion = 1.0; };
         }
       ];
