@@ -26,10 +26,22 @@
       layout = {
         gaps = 10;
         always-center-single-column = _: { };
+        # Let the single backdrop wallpaper show through instead of each
+        # workspace drawing its own opaque background (see layer-rules below).
+        background-color = "transparent";
         focus-ring = {
           width = 2;
         };
       };
+      # In the overview, workspaces zoom out and would each show their own copy
+      # of the wallpaper. Put noctalia's wallpaper surface in the backdrop
+      # instead, so it stays as one stationary full-screen image.
+      layer-rules = [
+        {
+          matches = [ { namespace = "^noctalia-wallpaper"; } ];
+          place-within-backdrop = true;
+        }
+      ];
       window-rules = [
         {
           draw-border-with-background = false;
