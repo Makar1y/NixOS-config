@@ -3,7 +3,7 @@ set -euo pipefail
 
 cd "$(dirname "$0")"
 
-nix flake update niridm
+nix flake update
 ./update-craft-apps.sh
 
 sudo nixos-rebuild switch --flake .#main
