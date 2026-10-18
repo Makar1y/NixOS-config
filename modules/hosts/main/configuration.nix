@@ -5,6 +5,7 @@
       self.nixosModules.mainHardware
       self.nixosModules.niri
       self.nixosModules.worklog
+      self.nixosModules.nixRetention
       inputs.niridm.nixosModules.niridm
     ];
 

@@ -98,9 +98,9 @@
         ],
         "center": [
           {
-            "compactMode": false,
+            "compactMode": true,
             "hideMode": "hidden",
-            "hideWhenIdle": false,
+            "hideWhenIdle": true,
             "id": "MediaMini",
             "maxWidth": 150,
             "panelShowAlbumArt": true,
