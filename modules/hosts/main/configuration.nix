@@ -6,6 +6,7 @@
       self.nixosModules.niri
       self.nixosModules.worklog
       self.nixosModules.nixRetention
+      self.nixosModules.spawnTerminal
       inputs.niridm.nixosModules.niridm
     ];
 

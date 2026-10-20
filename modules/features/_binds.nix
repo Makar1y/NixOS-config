@@ -5,8 +5,8 @@
   "Mod+Space".spawn-sh = "noctalia-shell ipc call launcher toggle"; # Application launcher
   "Mod+Tab".focus-column-right = _: { }; # Focus column right
   "Mod+Shift+Tab".focus-column-left = _: { }; # Focus column left
-  "Mod+T".spawn = "alacritty"; # Terminal
-  "Mod+Return".spawn = "alacritty"; # Terminal
+  "Mod+T".spawn-sh = "spawn-terminal"; # Terminal (opens in focused terminal's folder)
+  "Mod+Return".spawn-sh = "spawn-terminal"; # Terminal (opens in focused terminal's folder)
   "Mod+B".spawn = "firefox"; # Firefox
   "Mod+Shift+Return".spawn = "firefox"; # Firefox
   "Mod+Shift+M".spawn = "spotify"; # Spotify
