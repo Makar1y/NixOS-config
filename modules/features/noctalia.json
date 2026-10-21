@@ -4,7 +4,9 @@
     "bar": {
       "barType": "floating",
       "position": "top",
-      "monitors": ["eDP-1"],
+      "monitors": [
+        "eDP-1"
+      ],
       "density": "default",
       "showOutline": false,
       "showCapsule": true,
@@ -134,7 +136,7 @@
             "blacklist": [],
             "chevronColor": "none",
             "colorizeIcons": false,
-            "drawerEnabled": true,
+            "drawerEnabled": false,
             "hidePassive": false,
             "id": "Tray",
             "pinned": []
@@ -250,13 +252,28 @@
       "lockScreenBlur": 0.5,
       "lockScreenTint": 0.5,
       "keybinds": {
-        "keyUp": ["Up"],
-        "keyDown": ["Down"],
-        "keyLeft": ["Left"],
-        "keyRight": ["Right"],
-        "keyEnter": ["Return", "Enter"],
-        "keyEscape": ["Esc"],
-        "keyRemove": ["Del"]
+        "keyUp": [
+          "Up"
+        ],
+        "keyDown": [
+          "Down"
+        ],
+        "keyLeft": [
+          "Left"
+        ],
+        "keyRight": [
+          "Right"
+        ],
+        "keyEnter": [
+          "Return",
+          "Enter"
+        ],
+        "keyEscape": [
+          "Esc"
+        ],
+        "keyRemove": [
+          "Del"
+        ]
       },
       "reverseScroll": false,
       "smoothScrollEnabled": true
@@ -580,7 +597,9 @@
       "enabled": true,
       "enableMarkdown": false,
       "density": "default",
-      "monitors": ["eDP-1"],
+      "monitors": [
+        "eDP-1"
+      ],
       "location": "top",
       "overlayLayer": true,
       "backgroundOpacity": 0.5,
@@ -613,8 +632,15 @@
       "autoHideMs": 1000,
       "overlayLayer": true,
       "backgroundOpacity": 0.5,
-      "enabledTypes": [0, 1, 2, 3],
-      "monitors": ["eDP-1"]
+      "enabledTypes": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "monitors": [
+        "eDP-1"
+      ]
     },
     "audio": {
       "volumeStep": 3,
@@ -723,28 +749,28 @@
     "openedPanel": "",
     "lockScreenActive": false,
     "wallpapers": {
-      "eDP-1": "@HOME@/Pictures/Wallpapers/hypr.png"
+      "eDP-1": "@HOME@/Pictures/Wallpapers/NixOs_background.jpg"
     },
     "desktopWidgetsEditMode": false,
     "display": {
       "eDP-1": {
-        "connected": true,
-        "height": 1200,
         "name": "eDP-1",
-        "physical_height": 220,
-        "physical_width": 340,
-        "refresh_rate": 60002,
+        "connected": true,
         "scale": 1,
-        "transform": "Normal",
-        "vrr_enabled": false,
-        "vrr_supported": true,
         "width": 1920,
+        "height": 1200,
         "x": 0,
-        "y": 0
+        "y": 0,
+        "physical_width": 340,
+        "physical_height": 220,
+        "refresh_rate": 60002,
+        "vrr_supported": true,
+        "vrr_enabled": false,
+        "transform": "Normal"
       }
     },
     "notificationsState": {
-      "lastSeenTs": 1790171898000
+      "lastSeenTs": 1791724807000
     },
     "changelogState": {
       "lastSeenVersion": "v4.7.7"
