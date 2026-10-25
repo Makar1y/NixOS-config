@@ -4,34 +4,34 @@ let
   # github.com/storytold/<app>. Each ships an FHS-style bin/ + share/ tree.
   apps = {
     photocraft = {
-      version = "0.12.0";
-      hash = "sha256-+yuDAjDjICoe4Y7CDj9tJQ0naxZdeIEeg+tqdXJfnOI=";
+      version = "0.15.1";
+      hash = "sha256-tiK+QDVVEwVvgVKv6JXQoFwbw8NEoCf3cqmhL6PRwiM=";
     };
     filmcraft = {
-      version = "0.10.0";
-      hash = "sha256-ldehr8ueICHTNxoBFwCvbOL/4a8OHP6ZxvuYs6oyD4A=";
+      version = "0.12.0";
+      hash = "sha256-3f8KLsDYnl6eZWRO1yS1t5lZYAsWAv1OpmU7WlS/iP0=";
       audio = true;
     };
     wordcraft = {
-      version = "0.9.0";
-      hash = "sha256-j1B4AulxsWr6G23FZTF+swiF/7Kuwul206HdqkfFKdQ=";
+      version = "0.10.0";
+      hash = "sha256-ypnqNQugrqQQP8gCDK2Y8FHFjZ6fz2cMEZ2BAQjMRf8=";
     };
     pdfcraft = {
-      version = "0.11.0";
-      hash = "sha256-Da1dSyH8j9EZLouFTTjcwlf65mga4X8Q8bP0HoRIj08=";
+      version = "0.13.0";
+      hash = "sha256-WYUZ6ivHfGbKmpBiQeH+Psz3RfUGJ84829W15nWkVtM=";
     };
     gridcraft = {
-      version = "0.10.0";
-      hash = "sha256-t4ooYFzTRZT8Nd/BrTapJAVFcaE4JiX7dQb9cM37kZc=";
+      version = "0.11.1";
+      hash = "sha256-8sg+bCZEmmxFmD6QO/MsHUwwKyBC8mPq2ZUnESnHDoc=";
     };
     deckcraft = {
-      version = "0.9.0";
-      hash = "sha256-UxtMjNQ0ynZ+8h2g1E4JlmSvXV2WiwOLyPkncX+PqPE=";
+      version = "0.10.0";
+      hash = "sha256-VGYW6yMAzo77ILRKU+YKv+a5bXGsYGtFKjb9Icax/yg=";
       audio = true;
     };
     figcraft = {
-      version = "0.9.0";
-      hash = "sha256-Z/eGyBbCVVmLwSChUKxXy1qPJGk10p/otNKvoI+IMww=";
+      version = "0.10.0";
+      hash = "sha256-s+L/2rVNIDo/btGgAYuDJTAL0i2+1qAvCvZ1fz62ado=";
     };
   };
 
