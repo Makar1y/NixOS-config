@@ -4,6 +4,7 @@
     imports = [
       self.nixosModules.mainHardware
       self.nixosModules.niri
+      self.nixosModules.noctalia
       self.nixosModules.worklog
       self.nixosModules.nixRetention
       self.nixosModules.spawnTerminal
@@ -240,7 +241,6 @@
       nixfmt
 
       # Custom packages
-      self.packages.${pkgs.stdenv.hostPlatform.system}.noctalia-shell
       self.packages.${pkgs.stdenv.hostPlatform.system}.worklog
       eduvpn-client
 

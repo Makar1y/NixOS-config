@@ -64,6 +64,13 @@
           default-column-width = { proportion = 0.5; };
           default-window-height = { proportion = 0.5; };
         }
+        # Noctalia's settings window is a regular toplevel; float it (upstream recommendation).
+        {
+          matches = [ { app-id = "^dev\\.noctalia\\.Noctalia$"; } ];
+          open-floating = true;
+          default-column-width = { fixed = 1080; };
+          default-window-height = { fixed = 920; };
+        }
       ];
       cursor = {
         "xcursor-size" = 12;
@@ -75,8 +82,10 @@
         skip-at-startup = _: { };
       };
       spawn-at-startup = [
-        "noctalia-shell"
+        "noctalia"
       ];
+      # Allows notification actions and window activation requests from Noctalia.
+      debug."honor-xdg-activation-with-invalid-serial" = _: { };
       binds = import ./_binds.nix;
     };
     extraSettings = [

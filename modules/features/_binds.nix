@@ -2,7 +2,7 @@
   "Mod+Shift+Slash".spawn-sh = "alacritty -T Hotkeys -e less ~/.config/niri/binds.txt"; # Show keybinds
   "Mod+Ctrl+Tab".spawn-sh = "alacritty -T Files -e yazi"; # Files (yazi)
 
-  "Mod+Space".spawn-sh = "noctalia-shell ipc call launcher toggle"; # Application launcher
+  "Mod+Space".spawn-sh = "noctalia msg panel-toggle launcher"; # Application launcher
   "Mod+Tab".focus-column-right = _: { }; # Focus column right
   "Mod+Shift+Tab".focus-column-left = _: { }; # Focus column left
   "Mod+T".spawn-sh = "spawn-terminal"; # Terminal (opens in focused terminal's folder)
@@ -11,8 +11,8 @@
   "Mod+Shift+Return".spawn = "firefox"; # Firefox
   "Mod+Shift+M".spawn = "spotify"; # Spotify
   # "Mod+D".spawn = "fuzzel";
-  "Mod+S".spawn-sh = "noctalia-shell ipc call settings toggle"; # Settings
-  "Mod+Escape".spawn-sh = "noctalia-shell ipc call sessionMenu toggle"; # Session menu
+  "Mod+S".spawn-sh = "noctalia msg settings-toggle"; # Settings
+  "Mod+Escape".spawn-sh = "noctalia msg panel-toggle session"; # Session menu
   "Mod+O".toggle-overview = _: { repeat = false; }; # Overview
   "Mod+Q".close-window = _: { repeat = false; }; # Close window
 
@@ -146,17 +146,17 @@
   "Ctrl+Print".screenshot-screen = _: { }; # Screenshot screen
   "Alt+Print".screenshot-window = _: { }; # Screenshot window
 
-  "XF86AudioRaiseVolume".spawn-sh = "noctalia-shell ipc call volume increase"; # Volume up
-  "XF86AudioLowerVolume".spawn-sh = "noctalia-shell ipc call volume decrease"; # Volume down
-  "XF86AudioMute".spawn-sh = "noctalia-shell ipc call volume muteOutput"; # Mute
-  "XF86AudioMicMute".spawn-sh = "noctalia-shell ipc call volume muteInput"; # Mute microphone
-  "XF86AudioPlay".spawn-sh = "noctalia-shell ipc call media playPause"; # Play/pause
-  "XF86AudioPause".spawn-sh = "noctalia-shell ipc call media pause"; # Pause
-  "XF86AudioStop".spawn-sh = "noctalia-shell ipc call media stop"; # Stop
-  "XF86AudioNext".spawn-sh = "noctalia-shell ipc call media next"; # Next track
-  "XF86AudioPrev".spawn-sh = "noctalia-shell ipc call media previous"; # Previous track
-  "XF86MonBrightnessUp".spawn-sh = "noctalia-shell ipc call brightness increase"; # Brightness up
-  "XF86MonBrightnessDown".spawn-sh = "noctalia-shell ipc call brightness decrease"; # Brightness down
+  "XF86AudioRaiseVolume".spawn-sh = "noctalia msg volume-up"; # Volume up
+  "XF86AudioLowerVolume".spawn-sh = "noctalia msg volume-down"; # Volume down
+  "XF86AudioMute".spawn-sh = "noctalia msg volume-mute"; # Mute
+  "XF86AudioMicMute".spawn-sh = "noctalia msg mic-mute"; # Mute microphone
+  "XF86AudioPlay".spawn-sh = "noctalia msg media toggle"; # Play/pause
+  "XF86AudioPause".spawn-sh = "noctalia msg media pause"; # Pause
+  "XF86AudioStop".spawn-sh = "noctalia msg media stop"; # Stop
+  "XF86AudioNext".spawn-sh = "noctalia msg media next"; # Next track
+  "XF86AudioPrev".spawn-sh = "noctalia msg media previous"; # Previous track
+  "XF86MonBrightnessUp".spawn-sh = "noctalia msg brightness-up"; # Brightness up
+  "XF86MonBrightnessDown".spawn-sh = "noctalia msg brightness-down"; # Brightness down
 
   "Mod+Shift+Escape" = _: { # Toggle keyboard shortcuts inhibit
     props.allow-inhibiting = false;
@@ -169,6 +169,6 @@
   "Mod+Ctrl+B".spawn-sh = "alacritty -T Bluetooth -e bluetuith"; # Bluetooth (bluetuith)
   "Ctrl+Shift+Escape".spawn-sh = "alacritty --class btop -T btop -e btop --preset 0"; # System monitor (btop)
   "Mod+Shift+P".power-off-monitors = _: { }; # Power off monitors
-  "Mod+Shift+W".spawn-sh = "noctalia-shell ipc call wallpaper random"; # Random wallpaper
-  "Mod+Shift+N".spawn-sh = "noctalia-shell ipc call nightLight toggle"; # Night light
+  "Mod+Shift+W".spawn-sh = "noctalia msg wallpaper-random"; # Random wallpaper
+  "Mod+Shift+N".spawn-sh = "noctalia msg nightlight-toggle"; # Night light
 }
