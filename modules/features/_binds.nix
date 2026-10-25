@@ -20,7 +20,7 @@
   "Mod+Down".focus-window-down = _: { }; # Focus window down
   "Mod+Up".focus-window-up = _: { }; # Focus window up
   "Mod+Right".focus-column-or-monitor-right = _: { }; # Focus right
-  "Mod+H".focus-column-or-monitor-left = _: { }; # Focus left
+  "Mod+H".set-column-width = "50%"; # Resize column to 50%
   "Mod+J".focus-window-down = _: { }; # Focus window down
   "Mod+K".focus-window-up = _: { }; # Focus window up
   "Mod+L".focus-column-or-monitor-right = _: { }; # Focus right
