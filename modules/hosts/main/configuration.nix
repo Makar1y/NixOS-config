@@ -207,6 +207,7 @@
       bat
       lsd
       fastfetch
+      ripgrep
 
       # Utilities
       yazi
