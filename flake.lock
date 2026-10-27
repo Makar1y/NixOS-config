@@ -38,11 +38,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1792917267,
-        "narHash": "sha256-4xBSwznFKETDCsCRLBDggXxGicRt6uhU+KkfUDlOj1c=",
+        "lastModified": 1793080504,
+        "narHash": "sha256-1I4q4M0GivGvLRJEYrKAGH8Bl2xykVcN0Q8R0yJlbZo=",
         "owner": "Makar1y",
         "repo": "NiriDM",
-        "rev": "605319274a0e22528385fee34064964cda19a04a",
+        "rev": "7cf3fe665a612e3e004a15d65e89ac3d76b9d771",
         "type": "github"
       },
       "original": {
@@ -114,11 +114,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1792532408,
-        "narHash": "sha256-rasFTcWJo7CdUaCFcxcDTnMWlY6WxZo/X6EsbEqgIpM=",
+        "lastModified": 1793039441,
+        "narHash": "sha256-jy4OtEVuECXahyruvHqQegXnxmBZEzWQ2JMd9DKVNqw=",
         "owner": "BirdeeHub",
         "repo": "nix-wrapper-modules",
-        "rev": "e40208b34e08f764e6b972eb0ee919706e960eb2",
+        "rev": "afb6c5e9c38d4cd244748d9a9f0a6c4d1d7cb0e2",
         "type": "github"
       },
       "original": {

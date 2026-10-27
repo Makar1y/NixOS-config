@@ -197,6 +197,7 @@
       antigravity-cli
       androidStudioPackages.stable
       github-copilot-cli
+      codex-cli
 
       # Terminals & shell tooling
       alacritty
