@@ -5,7 +5,6 @@
       self.nixosModules.mainHardware
       self.nixosModules.niri
       self.nixosModules.noctalia
-      self.nixosModules.worklog
       self.nixosModules.nixRetention
       self.nixosModules.spawnTerminal
       inputs.niridm.nixosModules.niridm
@@ -243,7 +242,6 @@
       nixfmt
 
       # Custom packages
-      self.packages.${pkgs.stdenv.hostPlatform.system}.worklog
       eduvpn-client
 
       # Craft apps
@@ -271,7 +269,6 @@
       "L+ ${vars.home}/.config/niri/binds.txt - - - - ${
         pkgs.writeText "niri-binds.txt" (import ../../features/_binds-cheatsheet.nix)
       }"
-      "d ${vars.home}/.config/worklog 0700 ${vars.username} users -"
     ];
   };
 

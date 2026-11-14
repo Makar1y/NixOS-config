@@ -164,7 +164,6 @@
   };
   # "Mod+Shift+E".quit = _: { };
   # "Ctrl+Alt+Delete".quit = _: { };
-  "Mod+Shift+T".spawn-sh = "alacritty -T Worklog -e worklog sync"; # Worklog sync
   "Mod+Ctrl+W".spawn-sh = "alacritty -T Network -e nmtui"; # Network (nmtui)
   "Mod+Ctrl+B".spawn-sh = "alacritty -T Bluetooth -e bluetuith"; # Bluetooth (bluetuith)
   "Ctrl+Shift+Escape".spawn-sh = "alacritty --class btop -T btop -e btop --preset 0"; # System monitor (btop)
