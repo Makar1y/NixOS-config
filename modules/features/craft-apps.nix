@@ -13,20 +13,20 @@ let
       audio = true;
     };
     wordcraft = {
-      version = "0.18.1";
-      hash = "sha256-MSoFfUbdgFl8EtzP0Ql84l7epAuqrrULy28BrBrrrbU=";
+      version = "0.19.1";
+      hash = "sha256-7I2MwrkgSsA9E4DOyRDe/fLohQ2T6bh9YYTq/vYZaLQ=";
     };
     pdfcraft = {
-      version = "0.21.1";
-      hash = "sha256-wpGekETv/eMY5mgHrSohu7dKlVWzwLmfmtDEDPYc4l4=";
+      version = "0.22.0";
+      hash = "sha256-qJk/nuluh6zOz5CvQib/YKhLnheHrp/Y+kj/4Tlrw14=";
     };
     gridcraft = {
       version = "0.19.1";
       hash = "sha256-jZe7otW7AP1p7VUGSFLB/ZFN5A1ezVXKAcjfgbgolG0=";
     };
     deckcraft = {
-      version = "0.18.1";
-      hash = "sha256-W659VWZjhiRBHvlo8lMqszWNwoCIQURYPkl8VjHbiiY=";
+      version = "0.19.1";
+      hash = "sha256-7HWqrvEKbcSBP36/D3/Y+YBSDFs9BRuj12IEyeXXb+o=";
       audio = true;
     };
     figcraft = {
