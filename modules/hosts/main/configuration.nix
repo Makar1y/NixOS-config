@@ -212,6 +212,7 @@
       yazi
       qalculate-gtk
       xdg-user-dirs
+      obsidian
 
       # System monitors
       btop
