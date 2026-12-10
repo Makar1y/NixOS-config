@@ -266,7 +266,8 @@
       "L+ ${vars.home}/.config/alacritty/alacritty.toml - - - - ${./alacritty.toml}"
       "L+ ${vars.home}/.config/btop/btop.conf - - - - ${./btop.conf}"
       "d ${vars.home}/.config/nvim 0700 ${vars.username} users -"
-      "L+ ${vars.home}/.config/nvim/init.lua - - - - ${./nvim-init.lua}"
+      "L+ ${vars.home}/.config/nvim/init.lua - - - - ${./nvim/init.lua}"
+      "L+ ${vars.home}/.config/nvim/lua - - - - ${./nvim/lua}"
       "L+ ${vars.home}/.config/opencode/tui.json - - - - ${./opencode-tui.json}"
       "L+ ${vars.home}/.config/niri/binds.txt - - - - ${
         pkgs.writeText "niri-binds.txt" (import ../../features/_binds-cheatsheet.nix)
