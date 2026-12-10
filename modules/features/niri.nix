@@ -16,9 +16,13 @@
         "9" = _: { };
       };
       input.focus-follows-mouse = _: { };
-      input.keyboard.xkb = {
-        layout = "us,lt,ru";
-        options = "grp:alt_shift_toggle";
+      input.keyboard = {
+        xkb = {
+          layout = "us,lt,ru";
+          options = "grp:alt_shift_toggle";
+        };
+        # Turn Num Lock on when niri starts.
+        numlock = _: { };
       };
       input.touchpad = {
         tap = _: { };
