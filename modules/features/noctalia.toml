@@ -246,6 +246,7 @@ clipboard_history_max_entries = 100
 corner_radius_scale = 1.0
 font_family = "Sans Serif"
 input_borders = false
+launch_apps_as_systemd_services = true
 password_style = "random"
 polkit_agent = true
 popup_borders = false
@@ -413,16 +414,16 @@ transition_on_startup = true
     recursive = true
 
     [wallpaper.default]
-    path = "@HOME@/Pictures/Wallpapers/smeshariki4.png"
+    path = "@HOME@/Pictures/Wallpapers/3327497.jpg"
 
     [wallpaper.last]
-    path = "@HOME@/Pictures/Wallpapers/smeshariki4.png"
+    path = "@HOME@/Pictures/Wallpapers/3327497.jpg"
 
     [wallpaper.monitors.HDMI-A-1]
     path = "@HOME@/Pictures/Wallpapers/1-synth-scape.jpg"
 
     [wallpaper.monitors.eDP-1]
-    path = "@HOME@/Pictures/Wallpapers/smeshariki4.png"
+    path = "@HOME@/Pictures/Wallpapers/3327497.jpg"
 
 [weather]
 effects = true
